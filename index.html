@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【你的名字】 | AI 产品经理</title>
+  <meta name="description" content="【你的名字】的个人网站，AI 产品经理，专注 RAG、Agent 与产品增长。">
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --brand: #4f46e5;
+      --line: #e5e7eb;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(960px, 92%); margin: 0 auto; }
+    header {
+      padding: 28px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .logo { font-weight: 800; font-size: 18px; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; }
+    nav a { color: var(--muted); }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+      padding: 44px 0 40px;
+    }
+    .eyebrow {
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.15;
+      margin: 10px 0 14px;
+      letter-spacing: -0.02em;
+    }
+    .lead { font-size: 18px; color: #374151; margin: 0 0 22px; }
+    .buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: #4338ca; text-decoration: none; }
+    .btn-ghost { border-color: var(--line); background: #fff; color: var(--text); }
+    .avatar {
+      width: 200px;
+      height: 200px;
+      margin-left: auto;
+      border-radius: 32px;
+      background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      font-weight: 800;
+      box-shadow: 0 20px 50px rgba(79, 70, 229, 0.25);
+    }
+    section { padding: 36px 0; }
+    .section-title { font-size: 24px; margin: 0 0 8px; }
+    .section-sub { color: var(--muted); margin: 0 0 22px; font-size: 15px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tag {
+      background: #eef2ff;
+      color: #4338ca;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .project-link { font-size: 13px; font-weight: 600; }
+    .about {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+    }
+    .about p { margin: 0 0 10px; color: #374151; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #374151;
+    }
+    .contact {
+      background: linear-gradient(135deg, #111827, #1f2937);
+      color: #fff;
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .contact p { margin: 6px 0 0; color: #cbd5e1; }
+    footer { padding: 26px 0 40px; color: var(--muted); font-size: 13px; text-align: center; }
+    @media (max-width: 760px) {
+      .hero, .about { grid-template-columns: 1fr; }
+      .avatar { margin: 0; width: 130px; height: 130px; font-size: 40px; border-radius: 28px; }
+      .grid { grid-template-columns: 1fr; }
+      header { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">【你的名字】</div>
+      <nav>
+        <a href="#projects">项目</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">AI Product Manager</div>
+          <h1>你好，我是【你的名字】</h1>
+          <p class="lead">【一句话定位，例如：专注把 AI 能力做成可用、可衡量、可落地的产品。】</p>
+          <div class="buttons">
+            <a class="btn btn-primary" href="./resume.pdf" target="_blank" rel="noopener">下载简历</a>
+            <a class="btn btn-ghost" href="mailto:【你的邮箱】">联系我</a>
+          </div>
+        </div>
+        <div class="avatar" aria-hidden="true">【姓】</div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">代表项目</h2>
+        <p class="section-sub">每个项目都写清：解决什么问题、我做了什么、结果如何。</p>
+        <div class="grid">
+          <article class="card">
+            <h3>知识库问答（RAG）</h3>
+            <p>把散落的文档变成可检索、可引用、可评测的问答助手，解决“找不到、答不准”的问题。</p>
+            <div class="tags"><span class="tag">RAG</span><span class="tag">向量检索</span><span class="tag">评测</span></div>
+            <a class="project-link" href="【项目链接】" target="_blank" rel="noopener">查看详情 →</a>
+          </article>
+
+          <article class="card">
+            <h3>需求验真工作台</h3>
+            <p>用 AI 汇总访谈、工单、销售反馈和行为数据，给需求打“证据链”，辅助立项决策。</p>
+            <div class="tags"><span class="tag">AI PM</span><span class="tag">证据链</span><span class="tag">0→1</span></div>
+            <a class="project-link" href="【项目链接】" target="_blank" rel="noopener">查看详情 →</a>
+          </article>
+
+          <article class="card">
+            <h3>【项目三】</h3>
+            <p>【一句话描述：背景 + 你的动作 + 结果】</p>
+            <div class="tags"><span class="tag">【标签】</span><span class="tag">【标签】</span></div>
+            <a class="project-link" href="【项目链接】" target="_blank" rel="noopener">查看详情 →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 class="section-title">关于我</h2>
+        <p class="section-sub">【2~3 句话：你是谁、做过什么、擅长什么、想找什么机会】</p>
+        <div class="about">
+          <div>
+            <p>【工作/项目经历：公司、岗位、时间、核心成果】</p>
+            <p>【求职意向：目标岗位、城市、到岗时间】</p>
+          </div>
+          <div>
+            <div class="skill-list">
+              <span class="skill">需求分析</span>
+              <span class="skill">PRD / 原型</span>
+              <span class="skill">RAG / Agent</span>
+              <span class="skill">评测设计</span>
+              <span class="skill">数据分析</span>
+              <span class="skill">SQL</span>
+              <span class="skill">Figma</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <div>
+            <h2 class="section-title" style="margin: 0;">一起做点有意思的产品</h2>
+            <p>【你的邮箱】 · 微信：【你的微信号】</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:【你的邮箱】">发邮件</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 【你的名字】 · 用 HTML 手写</footer>
+  </div>
+</body>
+</html>
