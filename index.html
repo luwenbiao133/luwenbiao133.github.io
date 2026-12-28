@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI 产品经理｜个人作品集</title>
-  <meta name="description" content="AI 产品经理个人作品集：提示词工程平台、需求验真、项目管理系统、PC 与小程序同步、校园二手交易。">
+  <meta name="description" content="AI 产品经理个人作品集：提示词工程平台、AI 教练运营台、项目管理系统、PC 与小程序同步、校园二手交易。">
   <style>
     :root {
       --bg: #f6f7fb;
@@ -99,7 +99,7 @@
     }
 
     h1 {
-      font-size: clamp(52px, 11vw, 110px);
+      font-size: clamp(64px, 13vw, 140px);
       line-height: .95;
       letter-spacing: -.06em;
       margin: 16px 0 22px;
@@ -436,7 +436,7 @@
         <div class="eyebrow">AI Product Manager · Full-Stack Builder</div>
         <h1>鹿文彪</h1>
         <p class="lead">懂模型、会评测，也能把产品从 0 到 1 做出来。</p>
-        <p class="sublead">AI 产品经理 × 全栈开发者，独立完成 5 个从 0 到 1 的项目。关注大模型应用、RAG 知识库、需求验证和工具型产品。</p>
+        <p class="sublead">AI 产品经理 × 全栈开发者，独立完成 5 个从 0 到 1 的项目。关注大模型应用、RAG 知识库、AI 质量运营和工具型产品。</p>
         <div class="buttons">
           <a class="btn btn-primary" href="#projects">查看项目</a>
           <a class="btn btn-ghost" href="./resume.pdf" target="_blank" rel="noopener">下载简历</a>
@@ -494,28 +494,29 @@
         </article>
 
         <article class="card">
-          <div class="project-no">02 / EVIDENCE FIRST</div>
-          <h3>需求验真平台</h3>
-          <p class="subtitle">Evidence First：先验证，再排期</p>
+          <div class="project-no">02 / AI COACH OPS</div>
+          <h3>AI 教练运营台 · 异常会话处理台（MVP）</h3>
+          <p class="subtitle">从差评发现、AI 归因、人工把关到评测门禁发布的一体化闭环</p>
 
           <p class="label">问题</p>
-          <p class="desc">需求拍脑袋进排期、上线没人用：用证据链把“谁声音大听谁的”变成“没有证据的需求不进排期”。</p>
+          <p class="desc">AI 健身教练产生差评后，“坏案例”缺乏从发现、归因、修复到验证的闭环；伤病、孕期训练禁忌等安全类问题只能靠人肉排查。</p>
 
           <p class="label">我的动作</p>
-          <p class="desc">作为产品设计者与实现者，梳理 5 步闭环：材料导入 → 证据确认 → 需求证据卡 → 验证实验与结果回收 → 决策备忘录；用单文件、零依赖 HTML 完成覆盖 5 步向导的可交互原型，支持产品经理、创始人、销售客服、评审会成员 4 类角色视角，并支持 Markdown 备忘录一键导出。</p>
+          <p class="desc">独立完成纯前端 MVP 的全部设计与开发：搭建“待处理队列 → 会话详情 → AI 诊断卡”三栏主工作台；用可替换的本地规则引擎模拟 AI 完成归类、归因、起草修复、评测初筛四项工作，并设计评测用例集与严格发布门禁。坚持“AI 只起草、人工编辑后才能发布”的红线，实现知识发布/版本上线后异常会话自动流转、版本回滚自动重开的状态机；同时实现模拟课程计划 API（含约束过滤与打分），接口签名与真实后端一致，可无缝切换。</p>
 
           <p class="label">结果</p>
           <ul class="results">
-            <li>设计并落地“材料导入 → 证据确认 → 证据卡 → 验证实验 → 决策备忘录”5 步闭环</li>
-            <li>示例需求置信度 72% → 实验回写后 89%，判断自动更新</li>
-            <li>演示口径：5 个被否决需求节省约 38 人日，验证通过率 45%，证据平均 4.2 条/需求</li>
+            <li>形成可复用的 AI 产品质量运营工作流：差评发现 → AI 归因起草 → 人工把关 → 评测验证 → 门禁发布 → 状态自动流转，全程在一个界面内闭环完成</li>
+            <li>安全类问题（如伤病、孕期的训练禁忌）从“靠人肉排查”变为“规则约束 + 评测硬性失败门禁”双重兜底</li>
+            <li>修复效果可验证、可回滚，错误版本无法上线；知识发布/版本回滚自动触发异常会话流转与重开</li>
+            <li>AI 能力层做了接口抽象，本地规则引擎可无损替换为真实大模型，为后续接入真实 LLM 和云端数据铺平了道路</li>
           </ul>
 
           <div class="card-footer">
             <div class="tags">
-              <span class="tag">需求验证</span>
-              <span class="tag">证据链决策</span>
-              <span class="tag">原型设计</span>
+              <span class="tag">AI 质量运营闭环</span>
+              <span class="tag">Human-in-the-Loop</span>
+              <span class="tag">前端工程化</span>
             </div>
             <a class="project-link" href="https://www.modelscope.cn/studios/lu3075/lu" target="_blank" rel="noopener">查看详情 ↗</a>
           </div>
@@ -612,10 +613,10 @@
         <div>
           <div class="eyebrow">ABOUT</div>
           <h2 class="section-title">关于我</h2>
-          <p class="body-text">我是 AI 产品经理，也是能独立交付的全栈开发者。做过 5 个从 0 到 1 的项目，覆盖提示词工程与 RAG、需求验真、外包项目协作、PC/小程序同步和校园二手交易。习惯用可运行的原型、真实 API 调用和评测数据验证想法，而不是停留在文档。</p>
+          <p class="body-text">我是 AI 产品经理，也是能独立交付的全栈开发者。做过 5 个从 0 到 1 的项目，覆盖提示词工程与 RAG、AI 教练质量运营、外包项目协作、PC/小程序同步和校园二手交易。习惯用可运行的原型、真实 API 调用和评测数据验证想法，而不是停留在文档。</p>
 
           <p class="label">项目实践</p>
-          <p class="body-text">独立完成 5 个从 0 到 1 的项目，角色横跨产品定义、交互原型、前后端实现、自动化测试与部署。熟悉大模型应用链路：Prompt 调试与评测、RAG 知识库、向量检索、Agent 式证据抽取；能把想法做成可运行、可演示、可部署的产品。</p>
+          <p class="body-text">独立完成 5 个从 0 到 1 的项目，角色横跨产品定义、交互原型、前后端实现、自动化测试与部署。熟悉大模型应用链路：Prompt 调试与评测、RAG 知识库、向量检索、AI 质量运营、评测门禁与 Human-in-the-Loop 工作流；能把想法做成可运行、可演示、可部署的产品。</p>
 
           <div class="intent">求职意向：AI 产品经理 · 北京 · 随时到岗</div>
         </div>
@@ -627,9 +628,9 @@
             <strong>AI 产品</strong>
             <div class="skill-list">
               <span class="skill">需求分析</span>
-              <span class="skill">需求验证</span>
+              <span class="skill">AI 质量运营</span>
               <span class="skill">PRD</span>
-              <span class="skill">流程设计</span>
+              <span class="skill">流程与状态机设计</span>
               <span class="skill">原型设计</span>
             </div>
           </div>
@@ -642,6 +643,7 @@
               <span class="skill">向量检索</span>
               <span class="skill">评测</span>
               <span class="skill">Milvus</span>
+              <span class="skill">Human-in-the-Loop</span>
             </div>
           </div>
 
